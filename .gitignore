@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+exports/
+scratch/
+.gemini/
+venv/
+env/
+.vscode/
+.idea/
